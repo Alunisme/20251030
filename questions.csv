@@ -1,0 +1,9 @@
+question,optA,optB,optC,optD,correctIndex
+p5.js中的 'setup()' 函數何時執行?,只執行一次,每一幀都執行,點擊時執行,隨機執行,0
+哪個函數用來畫圓形?,rect(),triangle(),ellipse(),line(),2
+如何設置畫布背景顏色?,background(255),fill(0),stroke(100),colorMode(HSB),0
+'mouseX' 變數儲存什麼?,滑鼠的X座標,滑鼠的Y座標,畫布寬度,畫布高度,0
+'preload()' 函數的用途是?,繪製圖形,處理使用者輸入,在 setup 前載入資源,計算物理,2
+如何改變文字顏色?,color(),textFill(),fill(),stroke(),2
+p5.js 是基於哪種程式語言?,Python,Java,C++,JavaScript,3
+請問1+1=???,"1","2","3","4",1
